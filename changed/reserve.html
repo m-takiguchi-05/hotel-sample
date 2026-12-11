@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ご予約 | ホテル予約サンプル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">HOTEL SAMPLE</a><span class="sub">テスト練習用サイト</span></header>
+<main>
+<h1>ご予約：<span id="plan-name"></span></h1>
+<form id="reserve-form" novalidate>
+  <div class="field"><label for="date">宿泊日</label><input type="date" id="date" name="date" data-testid="date"><div class="error" id="date-error"></div></div>
+  <div class="field"><label for="nights">宿泊数（泊）</label><input type="number" id="nights" name="nights" value="1" min="1" max="9" data-testid="nights"><div class="error" id="nights-error"></div></div>
+  <div class="field"><label for="people">人数（名）</label><input type="number" id="people" name="people" value="1" min="1" max="9" data-testid="people"><div class="error" id="people-error"></div></div>
+  <div class="field"><label>オプション</label><label class="check"><input type="checkbox" id="breakfast" name="breakfast" data-testid="breakfast"> 朝食バイキング（1人1泊 1,000円）</label></div>
+  <div class="field"><label for="username">氏名</label><input type="text" id="username" name="username" data-testid="username"><div class="error" id="username-error"></div></div>
+  <div class="field"><label for="contact">確認のご連絡</label>
+    <select id="contact" name="contact" data-testid="contact"><option value="none">希望しない</option><option value="email">メールでのご連絡</option><option value="tel">電話でのご連絡</option></select></div>
+  <div class="field hidden" id="email-field"><label for="email">メールアドレス</label><input type="email" id="email" name="email" data-testid="email"><div class="error" id="email-error"></div></div>
+  <button type="submit" class="btn" id="confirm-button" data-testid="confirm-button">確認画面へ進む</button>
+</form>
+</main>
+<script src="app.js"></script>
+<script>initReserve();</script>
+</body>
+</html>

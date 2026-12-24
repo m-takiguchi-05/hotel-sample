@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ご予約の前に | ホテル予約サンプル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">HOTEL SAMPLE</a><span class="sub">テスト練習用サイト</span></header>
+<main>
+<h1>ご予約の前に</h1>
+<form id="terms-form" novalidate>
+  <div class="terms">宿泊約款（抜粋）：チェックインは15時からです。前日以降のキャンセルには、宿泊料金の50%を申し受けます。館内は全面禁煙です。</div>
+  <div class="field"><label class="check"><input type="checkbox" id="agree" data-testid="agree"> 宿泊約款に同意する</label><div class="error" id="agree-error"></div></div>
+  <div class="field"><label class="check"><input type="checkbox" id="newsletter" data-testid="newsletter"> お得な情報をメールで受け取る（任意）</label></div>
+  <div class="field"><label for="survey">当ホテルを何で知りましたか（任意）</label><select id="survey" data-testid="survey"><option value="">選択してください</option><option>検索</option><option>SNS</option><option>知人の紹介</option></select></div>
+  <button type="submit" class="btn" id="terms-next" data-testid="terms-next">次へ</button>
+</form>
+</main>
+<script>
+document.getElementById('terms-form').addEventListener('submit', e => {
+  e.preventDefault();
+  if (!document.getElementById('agree').checked) { document.getElementById('agree-error').textContent = '宿泊約款への同意が必要です。'; return; }
+  location.href = 'reserve.html' + location.search;
+});
+</script>
+</body>
+</html>

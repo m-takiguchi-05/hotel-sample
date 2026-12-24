@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>予約内容の確認 | ホテル予約サンプル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">HOTEL SAMPLE</a><span class="sub">テスト練習用サイト</span></header>
+<main>
+<h1>予約内容の確認</h1>
+<div class="card">
+  <table class="summary">
+    <tr><th>プラン</th><td id="c-plan"></td></tr>
+    <tr><th>宿泊日</th><td id="c-date"></td></tr>
+    <tr><th>人数</th><td id="c-people"></td></tr>
+    <tr><th>朝食バイキング</th><td id="c-breakfast"></td></tr>
+    <tr><th>氏名</th><td id="c-name"></td></tr>
+    <tr><th>確認のご連絡</th><td id="c-contact"></td></tr>
+    <tr><th>合計金額（税込）</th><td><span class="total" id="total-price" data-testid="total-price"></span></td></tr>
+  </table>
+  <div class="actions">
+    <button class="btn" id="finish-button" data-testid="finish-button">予約を確定する</button>
+    <a class="btn secondary" href="javascript:history.back()">戻る</a>
+  </div>
+  <div class="done hidden" id="done-message" data-testid="done-message">ご予約を受け付けました。ご来館をお待ちしております。</div>
+</div>
+</main>
+<script src="app.js"></script>
+<script>initConfirm();</script>
+</body>
+</html>
